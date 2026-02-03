@@ -1,11 +1,11 @@
 # Amazon Q Auto-Accept Extension
 
-VS Code extension yang secara otomatis menerima dan menjalankan perintah dari Amazon Q Developer.
+VS Code extension for Amazon Q Developer.
 
 ## Features
 
 - Auto-accept Amazon Q Developer commands
-- Toggle on/off dengan keyboard shortcut
+- Toggle on/off keyboard shortcut
 - Status indicator di status bar
 
 ## Usage
